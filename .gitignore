@@ -1,0 +1,15 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/Packages/com.unity.collab-proxy/
+
+# Visual Studio / Rider / VSCode 本地IDE文件
+/.idea/
+/.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
