@@ -14,6 +14,9 @@ namespace Game
 
         private void Awake()
         {
+            QualitySettings.vSyncCount = 0;        // 关闭垂直同步
+            Application.targetFrameRate = 100; // 设置目标帧率
+
             if (instance != null)
             {
                 Destroy(gameObject);
@@ -25,6 +28,8 @@ namespace Game
 
                 Config = new ConfigManager();
             }
+
+            Debug.Log("Game start load...");
         }
 
         private void OnDestroy()

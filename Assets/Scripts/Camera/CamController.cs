@@ -48,11 +48,11 @@ namespace Game
 
             pitch = Mathf.Clamp(pitch, camData.minAngle, camData.maxAngle);
 
-            Vector3 start = target.position;
+            Vector3 start = target.position + Vector3.up * camData.fallowHighOff;
             Quaternion rotate = Quaternion.Euler(pitch, yaw, 0);
 
             Vector3 dir = rotate * Vector3.back;
-            Vector3 pos = start + dir * camData.springLength + Vector3.up * camData.fallowHighOff;
+            Vector3 pos = start + dir * camData.springLength;
             if (Physics.SphereCast(start, camData.colliderRadius, dir, out var hit, camData.springLength, camData.collision))
             {
                 pos = hit.point + hit.normal * camData.colliderRadius;
