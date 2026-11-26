@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
+using Game.Player.Control;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public class RooState : State
     {
@@ -10,7 +11,7 @@ namespace Game.HSM
         Vector3 currentV;
         Quaternion targetRot;
 
-        public RooState(string stateName, Player player, StateMachine machine) : base(stateName, player, machine)
+        public RooState(string stateName, PlayerController player, StateMachine machine) : base(stateName, player, machine)
         {
         }
 
@@ -19,6 +20,32 @@ namespace Game.HSM
             base.Enter();
 
             character = player.Character;
+
+            Debug.Log(stateName);
+        }
+
+        protected override State Transition()
+        {
+            if (player.InputBuffer.Consume("Jump") && !player.IsClimb && player.InputDir.sqrMagnitude > 0.001f)
+            {
+                ClimbType climbType = player.GetClimbType();
+                switch (climbType)
+                {
+                    case ClimbType.None:
+                        return player.Jump;
+
+                    case ClimbType.ClimbUp1m:
+                        return player.ClimbUp;
+
+                    case ClimbType.ClimbOver:
+                        return player.ClimbOver;
+
+                    default:
+                        return player.Jump;
+                }
+            }
+
+            return base.Transition();
         }
 
         protected override void Update(float dt)
@@ -49,7 +76,7 @@ namespace Game.HSM
             if (player.InputDir.sqrMagnitude > 0.0001f)          // 没输入时不能调用 LookRotation
             {
                 targetRot = Quaternion.LookRotation(player.InputDir, Vector3.up);
-                player.transform.rotation = Quaternion.Slerp(player.transform.rotation, targetRot, player._MovementData.rotateSpeed * dt);
+                player.transform.rotation = Quaternion.Slerp(player.transform.rotation, targetRot, player.MovementParams.rotateSpeed * dt);
             }
         }
     }

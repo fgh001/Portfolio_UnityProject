@@ -1,7 +1,4 @@
-﻿using Game;
-using System;
-using System.Collections;
-using System.Collections.Generic;
+﻿using Game.Player.Control;
 using UnityEngine;
 
 namespace Game
@@ -9,18 +6,18 @@ namespace Game
     public class PlayerAnim : MonoBehaviour
     {
         private Animator animator;
-        private Player player;
+        private PlayerController player;
 
         private int idleHash;
         private int fallHash;
         private int walkHash;
         private int jumpHash;
-        private int climbUpHash;
+        private int climbUp1mHash;
 
         private void Awake()
         {
             animator = GetComponent<Animator>();
-            player = GetComponentInParent<Player>(true);
+            player = GetComponentInParent<PlayerController>(true);
         }
 
         private void Start()
@@ -29,7 +26,7 @@ namespace Game
             fallHash = Animator.StringToHash("Fall");
             walkHash = Animator.StringToHash("Walk");
             jumpHash = Animator.StringToHash("Jump");
-            climbUpHash = Animator.StringToHash("ClimbUp");
+            climbUp1mHash = Animator.StringToHash("ClimbUp");
 
             player.OnStateChange += StateChange;
         }
@@ -53,8 +50,8 @@ namespace Game
                 case "Walk":
                     hash = walkHash;
                     break;
-                case "ClimbUp":
-                    hash = climbUpHash;
+                case "ClimbUp1m":
+                    hash = climbUp1mHash;
                     break;
             }
 

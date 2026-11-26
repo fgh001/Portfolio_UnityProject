@@ -1,5 +1,5 @@
 ﻿
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public class CustormTypes
     {
@@ -9,8 +9,8 @@ namespace Game.HSM
     [System.Serializable ]
     public enum ClimbType
     {
-        None = 0,
-        JumpUp = 1,
-        ClimbUp1m = 2
+        None,
+        ClimbUp1m,
+        ClimbOver
     }
 }

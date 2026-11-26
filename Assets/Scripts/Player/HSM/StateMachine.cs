@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
 
     public class StateMachine

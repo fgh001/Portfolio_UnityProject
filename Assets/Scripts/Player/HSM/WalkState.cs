@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
+using Game.Player.Control;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public class WalkState : GroundedState
     {
@@ -10,7 +11,7 @@ namespace Game.HSM
 
         float hitWallCounter;
 
-        public WalkState(string stateName, Player player, StateMachine machine) : base(stateName, player, machine)
+        public WalkState(string stateName, PlayerController player, StateMachine machine) : base(stateName, player, machine)
         {
         }
 
@@ -27,7 +28,7 @@ namespace Game.HSM
         {
             if (hitWallCounter > 0.25f || player.InputDir.sqrMagnitude < 0.001f)
             {
-                return player._IdleState;
+                return player.Idle;
             }
 
             return base.Transition();
@@ -44,7 +45,7 @@ namespace Game.HSM
 
             current = player.Velocity;
             next = current;
-            next += player.InputDir * player._MovementData.speedAddForce * dt;
+            next += player.InputDir * player.MovementParams.speedAddForce * dt;
             hor = new Vector3(next.x, 0f, next.z);
             hor = Vector3.ClampMagnitude(hor, player.RoleData.walkSpeed);
             next = new Vector3(hor.x, next.y, hor.z);

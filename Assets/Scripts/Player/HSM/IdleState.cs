@@ -1,12 +1,13 @@
-﻿using UnityEngine;
+﻿using Game.Player.Control;
+using UnityEngine;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public class IdleState : GroundedState
     {
         private Vector3 velocity;
 
-        public IdleState(string stateName, Player player, StateMachine machine) : base(stateName, player, machine)
+        public IdleState(string stateName, PlayerController player, StateMachine machine) : base(stateName, player, machine)
         {
         }
 
@@ -23,7 +24,7 @@ namespace Game.HSM
 
             if (!player.IsGoHitWall && player.InputDir.sqrMagnitude > 0.001f)
             {
-                return player._WalkState;
+                return player.Walk;
             }
 
             return base.Transition();
@@ -33,7 +34,7 @@ namespace Game.HSM
         {
             base.Update(dt);
 
-            float speedReduceForce = player._MovementData.speedReduceForce;
+            float speedReduceForce = player.MovementParams.speedReduceForce;
             velocity.x = Mathf.MoveTowards(velocity.x, 0f, dt * speedReduceForce);
             velocity.z = Mathf.MoveTowards(velocity.z, 0f, dt * speedReduceForce);
             player.Velocity = velocity;

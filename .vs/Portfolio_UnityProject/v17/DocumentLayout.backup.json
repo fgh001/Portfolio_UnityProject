@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\assets\\scripts\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|c:\\users\\1\\desktop\\myrecord\\portfolio_unityproject\\portfolio_unityproject\\assets\\scripts\\player\\hsm\\airstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\hsm\\airstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|c:\\users\\1\\desktop\\myrecord\\portfolio_unityproject\\portfolio_unityproject\\assets\\scripts\\player\\hsm\\custormparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\hsm\\custormparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\assets\\scripts\\player\\hsm\\custormtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\hsm\\custormtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|c:\\users\\1\\desktop\\myrecord\\portfolio_unityproject\\portfolio_unityproject\\assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004B2747-2AF9-D14C-4527-244881554289}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,43 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CustormTypes.cs",
-              "DocumentMoniker": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\HSM\\CustormTypes.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\HSM\\CustormTypes.cs",
-              "ToolTip": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\HSM\\CustormTypes.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Player\\HSM\\CustormTypes.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "AirState.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\HSM\\AirState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\HSM\\AirState.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\HSM\\AirState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\HSM\\AirState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvwwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T07:02:43.062Z",
+              "WhenOpened": "2026-11-26T07:39:42.854Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CustormParams.cs",
-              "DocumentMoniker": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\HSM\\CustormParams.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\HSM\\CustormParams.cs",
-              "ToolTip": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\HSM\\CustormParams.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Player\\HSM\\CustormParams.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T07:01:27.262Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Player.cs",
-              "DocumentMoniker": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\Player.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\Player.cs",
-              "ToolTip": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\Player.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Player\\Player.cs",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAYwI0AAAANAAAAAAAAAA==",
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\MyRecord\\Portfolio_UnityProject\\Portfolio_UnityProject\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAywBUAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T02:23:37.013Z",
               "EditorCaption": ""

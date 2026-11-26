@@ -269,30 +269,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dea090c3b65b5554a82fed2c0b523b0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  roleType: 1
-  movementData:
+  _roleType: 1
+  _movement:
     speedAddForce: 60
     speedReduceForce: 50
     rotateSpeed: 6
     airSpeedLower: 0.2
-  groundCheck:
+  _climbCheck:
+    climbLayer:
+      serializedVersion: 2
+      m_Bits: 256
+    fwdCheckLenProportion: 0.5
+    upCheckLenProportion: 1
+  _groundCheck:
     start: {fileID: 8757707209512241378}
     radius: 0.25
     ground:
       serializedVersion: 2
-      m_Bits: 320
-  faceWallData:
-    start: {fileID: 2362744229139477843}
-    length: 0.4
-    layerMask:
-      serializedVersion: 2
-      m_Bits: 448
-  climbUpParams:
-    start: {fileID: 4014984257602414608}
-    length: 0.85
-    layer:
-      serializedVersion: 2
-      m_Bits: 320
+      m_Bits: 64
 --- !u!95 &1505047389700787243
 Animator:
   serializedVersion: 5

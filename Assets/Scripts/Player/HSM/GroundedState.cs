@@ -1,12 +1,13 @@
 ﻿using UnityEngine;
+using Game.Player.Control;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public class GroundedState : RooState
     {
         protected bool triggerJump;
 
-        public GroundedState(string stateName, Player player, StateMachine machine) : base(stateName, player, machine)
+        public GroundedState(string stateName, PlayerController player, StateMachine machine) : base(stateName, player, machine)
         {
         }
 
@@ -21,12 +22,12 @@ namespace Game.HSM
         {
             if (triggerJump && timeTiemr <= 0)
             {
-                return player._JumpState;
+                return player.Jump;
             }
 
             if (!player.IsGround)
             {
-                return player._FallState;
+                return player.Fall;
             }
 
             return base.Transition();

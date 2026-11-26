@@ -20,7 +20,7 @@ namespace Game
             InputX = Input.GetAxisRaw("Horizontal");
             InputY = Input.GetAxisRaw("Vertical");
 
-            if (Input.GetKeyDown(KeyCode.Space)) _bufferTimes["jump"] = Time.time;
+            if (Input.GetKeyDown(KeyCode.Space)) _bufferTimes["Jump"] = Time.time;
 
             CleanupExpired();
         }

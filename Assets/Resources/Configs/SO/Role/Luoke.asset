@@ -14,10 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   roleType: 1
   roleName: "\u7F57\u514B"
-  roleHigh: 1.85
-  walkSpeed: 8
-  airMoveSpeedProportion: 0.2
+  walkSpeed: 6
+  runSpeed: 10
   jumpForce: 8
-  sprintForce: 1
-  climbUpTime: 0.5
-  climbUpSpeed: 1

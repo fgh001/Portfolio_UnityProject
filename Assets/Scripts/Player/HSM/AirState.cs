@@ -1,8 +1,10 @@
-﻿namespace Game.HSM
+﻿using Game.Player.Control;
+
+namespace Game.Player.HSM
 {
     public class AirState : RooState
     {
-        public AirState(string stateName, Player player, StateMachine machine) : base(stateName, player, machine)
+        public AirState(string stateName, PlayerController player, StateMachine machine) : base(stateName, player, machine)
         {
         }
 
@@ -10,12 +12,12 @@
         {
             if (player.Character.velocity.y < 0)
             {
-                return player._FallState;
+                return player.Fall;
             }
 
             if (player.IsGround)
             {
-                return player._IdleState;
+                return player.Idle;
             }
 
             return base.Transition();

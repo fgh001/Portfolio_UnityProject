@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public class CustormParams
     {
@@ -27,6 +27,8 @@ namespace Game.HSM
     [System.Serializable]
     public class ClimbCheckParams
     {
+        public LayerMask climbLayer;
+
         public float fwdCheckLenProportion = 0.5f;
         public float upCheckLenProportion = 1f;
     }

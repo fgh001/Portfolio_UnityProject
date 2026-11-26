@@ -5,17 +5,15 @@ namespace Game
     [CreateAssetMenu(fileName = "RoleData", menuName = "Config/RoleData")]
     public class RoleData : ScriptableObject
     {
-        [Header("Base Info")]
+        [Header("Base")]
         public RoleType roleType = RoleType.None;
         public string roleName = "default";
-        public float roleHigh = 2f;
 
         [Header("Speed")]
-        public float walkSpeed = 1f;
-        public float airMoveSpeedProportion = 0.5f;
+        public float walkSpeed = 6f;
+        public float runSpeed = 10f;
 
         [Header("Force")]
-        public float jumpForce = 1f;
-        public float sprintForce = 1f;
+        public float jumpForce = 6f;
     }
 }

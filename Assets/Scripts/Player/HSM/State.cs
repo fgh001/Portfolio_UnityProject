@@ -1,17 +1,18 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Game.Player.Control;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     public abstract class State
     {
         protected string stateName;
-        protected Player player;
+        protected PlayerController player;
         protected StateMachine machine;
         protected float timeTiemr;
 
-        public State(string stateName, Player player, StateMachine machine)
+        public State(string stateName, PlayerController player, StateMachine machine)
         {
             this.stateName = stateName;
             this.player = player;
@@ -35,7 +36,7 @@ namespace Game.HSM
             State state = Transition();
             if(state != null && state != machine.ActiveState && timeTiemr <= 0)
             {
-                player._StateMachine.ChangeState(state);
+                player.Machine.ChangeState(state);
                 return;
             }
 

@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
+using Game.Player.Control;
 
-namespace Game.HSM
+namespace Game.Player.HSM
 {
     #region Air
 
@@ -10,7 +11,7 @@ namespace Game.HSM
         Vector3 next;
         Vector3 hor;
 
-        public FallState(string stateName, Player player, StateMachine machine) : base(stateName, player, machine)
+        public FallState(string stateName, PlayerController player, StateMachine machine) : base(stateName, player, machine)
         {
         }
 
@@ -27,7 +28,7 @@ namespace Game.HSM
 
             current = player.Velocity;
             next = current;
-            next += player.InputDir * player._MovementData.speedAddForce * dt * player.RoleData.airMoveSpeedProportion;
+            next += player.InputDir * player.MovementParams.speedAddForce * dt * player.AirMoveSpeedProportion;
             hor = new Vector3(next.x, 0f, next.z);
             hor = Vector3.ClampMagnitude(hor, player.RoleData.walkSpeed);
             next = new Vector3(hor.x, next.y, hor.z);
